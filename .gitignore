@@ -1,0 +1,19 @@
+# Qt build folders
+build/
+build-*/
+
+# Qt Creator user files
+*.pro.user
+*.pro.user.*
+*.user
+*.autosave
+
+# Object & temp files
+*.o
+*.obj
+*.log
+*.exe
+*.out
+
+# Qt cache
+.qmake.stash
