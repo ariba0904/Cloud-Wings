@@ -107,7 +107,7 @@ By bringing flight exploration, passenger accounts, booking management, and admi
 
 ## 👩‍💻 Developed By
 
-**Ariba**  
+**Jannatul Maowa Ariba**  
 Computer Science and Engineering Student  
 International Islamic University Chittagong (IIUC)
 
