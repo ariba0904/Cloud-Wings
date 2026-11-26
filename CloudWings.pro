@@ -1,6 +1,8 @@
 QT += core gui sql widgets printsupport
 
 CONFIG += c++17
+CONFIG += release
+CONFIG -= debug
 
 TARGET = CloudWings
 
